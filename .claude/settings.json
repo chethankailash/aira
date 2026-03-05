@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wsl node --version)",
+      "Bash(wsl.exe -e node --version)"
+    ]
+  }
+}

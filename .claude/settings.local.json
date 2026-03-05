@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /home/kailashn/aira)",
+      "Read(///wsl.localhost/Ubuntu/home/**)"
+    ]
+  }
+}
